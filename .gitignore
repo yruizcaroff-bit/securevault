@@ -1,0 +1,11 @@
+# Fichiers de compilation .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+
+# Ne jamais publier un coffre, même de test
+vault.json
+*.bak
+*.tmp
